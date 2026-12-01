@@ -1,3 +1,8 @@
 Hallo Git!
 Das ist meine erste Änderung.
 VG Thurid
+
+Hallo Git!
+Das ist meine zweite Änderung. Und meine Dritte.
+VG
+Thurid
