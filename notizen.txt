@@ -1,0 +1,2 @@
+Meine Notizen zu Git!
+Wichtig: Untracked bedeutet, dass Git diese Datei noch nicht kennt. Kontrolle mit git status
