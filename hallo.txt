@@ -6,3 +6,5 @@ Hallo Git!
 Das ist meine zweite Änderung. Und meine Dritte.
 VG
 Thurid
+
+Wir üben mit Fehlern in Commit-Nachrichten. 
