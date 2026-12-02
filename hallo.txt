@@ -8,4 +8,4 @@ VG
 Thurid
 
 Neue Zeile aus meinem Feature-Branch.
-Zweiter Versuch.
+Zweiter Versuch. Wichtige Änderung in main.
