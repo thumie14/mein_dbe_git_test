@@ -1,4 +1,4 @@
-Hallo Git!
+Hallo Git! Heute lerne ich Merge-Konflikte. 
 Das ist meine erste Änderung.
 VG Thurid
 
