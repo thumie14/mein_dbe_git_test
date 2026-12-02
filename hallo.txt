@@ -1,4 +1,4 @@
-Hallo Git!
+Hallo Git! Schön Dich zu sehen :-)
 Das ist meine erste Änderung.
 VG Thurid
 
